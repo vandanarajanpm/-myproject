@@ -30,7 +30,7 @@ class Student{
 
 public class StudentAggrigation {
 	public static void main(String[] args) {
-		Address address=new Address("Hamdan","Abu dhabi","Uae");
+		Address address=new Address("Kovoor","Calicut","Kerala");
 		Student student=new Student(01,"vandana",address);
 		System.out.println("Details of the student:");
 		student.display();
